@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas 26000 | Particle Tree</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050b12;
+    color: white;
+    overflow-x: hidden;
+}
+
+canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #e9bd69;
+}
+
+.tag {
+    color: #70d99a;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 10px 65px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 8vw, 75px);
+    color: #f4d18e;
+    margin-bottom: 20px;
+    text-shadow: 0 0 35px #b98b35;
+}
+
+.hero p {
+    color: #b9c6c4;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: auto;
+}
+
+.counter {
+    margin: 35px auto;
+    color: #f5cb78;
+    font-family: Georgia, serif;
+    font-size: 48px;
+}
+
+.counter small {
+    display: block;
+    color: #91a59c;
+    font-family: Arial;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 16px 27px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: .25s;
+}
+
+.primary {
+    background: linear-gradient(120deg, #eac36f, #c28c39);
+    color: #111;
+}
+
+.secondary {
+    border: 1px solid #668a71;
+    color: #bce7c8;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.15);
+}
+
+.section {
+    margin: 45px 0;
+    padding: 30px;
+    background: rgba(15, 29, 33, .85);
+    border: 1px solid rgba(205, 178, 105, .17);
+    border-radius: 15px;
+}
+
+.section h2 {
+    color: #e9c783;
+    margin-bottom: 20px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.feature {
+    background: #101e22;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #263d35;
+}
+
+.feature h3 {
+    color: #80d89e;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    color: #a9b8b4;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+pre {
+    background: #03090e;
+    color: #a9e4b7;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-x: auto;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 10px;
+    color: #82928d;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    .hero {
+        padding-top: 65px;
+    }
+
+    .section {
+        padding: 22px;
+    }
+
+    .counter {
+        font-size: 39px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="snow"></canvas>
+
+<div class="container">
+
+<nav>
+    <div class="logo">✦ CHRISTMAS 26000</div>
+    <div class="tag">PYTHON PROJECT</div>
+</nav>
+
+<section class="hero">
+
+    <h1>Merry Christmas</h1>
+
+    <p>
+        26,000 glowing particles. One magical Christmas tree.
+        Experience a real-time particle simulation built with Python
+        and Pygame.
+    </p>
+
+    <div class="counter">
+        26,000
+        <small>PARTICLES • ONE CHRISTMAS TREE</small>
+    </div>
+
+    <div class="buttons">
+
+        <!-- Put your ZIP file in this same folder -->
+        <a class="btn primary"
+           href="Christmas-26000.zip"
+           download>
+           ↓ Download Project ZIP
+        </a>
+
+        <!-- Put your Python file in this same folder -->
+        <a class="btn secondary"
+           href="christmas_26000.py"
+           download>
+           Download Python Code
+        </a>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>✦ About the Project</h2>
+
+    <p style="color:#b5c5bd;line-height:1.8">
+        Christmas 26000 is a real-time 3D particle animation.
+        Thousands of tiny golden and green particles assemble
+        into a rotating Christmas tree with snowfall and a glowing star.
+    </p>
+
+</section>
+
+<section class="section">
+
+    <h2>✦ Features</h2>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>26,000 Particles</h3>
+            <p>Thousands of animated particles create the tree.</p>
+        </div>
+
+        <div class="feature">
+            <h3>3D Simulation</h3>
+            <p>Perspective projection and continuous tree rotation.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Golden & Green</h3>
+            <p>Christmas colours with glowing particle effects.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Live Animation</h3>
+            <p>Watch particles assemble into a Christmas tree.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>✦ How to Run</h2>
+
+    <p style="color:#b5c5bd">
+        1. Install Python on your computer.<br><br>
+        2. Open the project folder in VS Code.<br><br>
+        3. Install the required libraries:
+    </p>
+
+    <pre>py -m pip install pygame numpy</pre>
+
+    <p style="color:#b5c5bd">
+        4. Run the animation:
+    </p>
+
+    <pre>py christmas_26000.py</pre>
+
+    <p style="color:#b5c5bd">
+        Press SPACE to replay and ESC to exit.
+    </p>
+
+</section>
+
+<footer>
+    ✦ CHRISTMAS 26000 ✦
+    <br><br>
+    Made with Python & Pygame
+</footer>
+
+</div>
+
+<script>
+// Animated falling snow background
+const canvas = document.getElementById("snow");
+const ctx = canvas.getContext("2d");
+
+let flakes = [];
+
+function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    flakes = Array.from({length:100}, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2 + 0.5,
+        speed: Math.random() * 1.5 + 0.4
+    }));
+}
+
+function animateSnow() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    ctx.fillStyle = "rgba(235,245,255,0.7)";
+
+    flakes.forEach(f => {
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fill();
+
+        f.y += f.speed;
+        f.x += Math.sin(f.y * 0.01) * 0.4;
+
+        if (f.y > canvas.height) {
+            f.y = -5;
+            f.x = Math.random() * canvas.width;
+        }
+    });
+
+    requestAnimationFrame(animateSnow);
+}
+
+window.addEventListener("resize", resize);
+
+resize();
+animateSnow();
+</script>
+
+</body>
+</html>
